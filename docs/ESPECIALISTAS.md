@@ -1,26 +1,62 @@
-# Especialistas por disciplina
+# Especialistas por disciplina: alto-risco-ou-nao
 
-Vereditos do nascimento, referência, decisão e evidência por item.
-Evidência amarrada à árvore do HEAD publicado.
+Vereditos conferidos na passada ESP-01 a ESP-07 de 21/12/2026, com a
+numeração do ROSTER oficial (ESP-01 produto, ESP-02 arquitetura,
+ESP-03 UX/UI, ESP-04 front-end, ESP-05 back-end/API, ESP-06
+dados/BI, ESP-07 mobile, e assim por diante até ESP-21). A versão de
+nascimento trazia os códigos fora do ROSTER; a evidência foi
+preservada e redistribuída para o departamento certo nesta passada.
+Amarração: árvore resultante desta passada, marcada pela tag v1.0.0
+e pela release com SBOM; push novo invalida o veredito afetado.
+N/A só por superfície inexistente, com o motivo na linha.
 
-- ESP-01: PASSA. Evidência: arquitetura de núcleo puro e interface fina, docs/architecture.md.
-- ESP-02: PASSA. Evidência: segurança web com CSP fechada e innerHTML proibido, THREAT-MODEL.md.
-- ESP-03: PASSA. Evidência: QA visual com screenshot nos 3 tamanhos e baselines versionadas.
-- ESP-04: PASSA. Evidência: acessibilidade axe sem critical ou serious e foco visível.
-- ESP-05: PASSA. Evidência: performance com budget medido e fontes só latinas.
-- ESP-06: PASSA. Evidência: testes unidade, interface, fuzz e mutação com break de 100%.
-- ESP-07: PASSA. Evidência: supply chain com actions por SHA, actions.lock, SBOM e Scorecard.
-- ESP-08: PASSA. Evidência: privacidade sem coleta e histórico local apagável, PRIVACY.md.
-- ESP-09: PASSA. Evidência: conteúdo com fonte e data, aviso de que ainda não é lei.
-- ESP-10: PASSA. Evidência: responsivo na matriz de 320 a 1920 px e paisagens.
-- ESP-11: PASSA. Evidência: design com identidade própria e tokens versionados.
-- ESP-12: PASSA. Evidência: DAST ZAP semanal com gate HIGH e regras justificadas.
-- ESP-13: PASSA. Evidência: dependências com Dependabot, cooldown e auditoria bloqueante.
-- ESP-14: PASSA. Evidência: regressão visual com pixelmatch e teto de diff declarado.
-- ESP-15: PASSA. Evidência: orçamento de celular declarado e medido no CI.
-- ESP-16: PASSA. Evidência: teclado com skip link, atalhos e movimento reduzido.
-- ESP-17: PASSA. Evidência: formato e lint reais que reprovam, sem travessão.
-- ESP-18: PASSA. Evidência: frescor de dados com validade que reprova o CI.
-- ESP-19: PASSA. Evidência: observabilidade de Pages com uptime horário e security.txt.
-- ESP-20: N/A. Evidência: superfície inexistente: sem servidor, banco ou fila neste jogo estático.
-- ESP-21: PASSA. Evidência: documentação completa com matriz, ameaça, design e arsenal.
+- ESP-01 Produto/requisitos: PASSA. Dor, persona, JTBD, North Star,
+  métrica de guarda e critérios de aceite em `docs/PRODUTO.md`, com
+  fonte nomeada e datada e aviso de que ainda não é lei.
+- ESP-02 Arquitetura de software: PASSA. Núcleo puro em `src/core`
+  e interface fina em `src/ui`, decisão em `docs/architecture.md`.
+- ESP-03 UX/UI/design system: PASSA. Identidade de ata de
+  classificação com tokens versionados em `docs/DESIGN.md`, estados
+  completos e QA visual com baselines nos 3 tamanhos.
+- ESP-04 Front-end: PASSA. TypeScript tipado, CSP fechada, sem
+  innerHTML, console silencioso e axe sem critical ou serious.
+- ESP-05 Back-end/API: N/A. Sem servidor, API ou banco: jogo
+  estático 100% local, superfície inexistente.
+- ESP-06 Dados/BI: PASSA. Casos com fonte, data e validade que
+  reprova o CI ao vencer, dicionário em
+  `docs/DICIONARIO-DE-DADOS.md` e histórico local validado.
+- ESP-07 Mobile/PWA: PASSA. Responsivo na matriz de 320 a 1920 px e
+  paisagens, manifest instalável com ícones PNG, maskable distinto,
+  shortcut para âncora real, screenshots do diálogo de instalação e
+  service worker network-first; share_target N/A justificado em
+  `docs/MOBILE.md`.
+- ESP-08 Desktop: N/A. Sem aplicativo desktop; a web responsiva
+  cobre computador, tablet e celular.
+- ESP-09 IoT/embarcado: N/A. Sem firmware nem hardware.
+- ESP-10 Cloud/DevOps/SRE: PASSA. GitHub Pages com uptime horário,
+  security.txt e workflows pinados por SHA com actions.lock.
+- ESP-11 Segurança ofensiva: PASSA. Teste adversário documentado e
+  DAST ZAP com gate e regras justificadas em `.zap/rules.tsv`.
+- ESP-12 Segurança defensiva/AppSec: PASSA. CSP restritiva,
+  Dependabot com cooldown e auditoria bloqueante, secret scanning
+  com push protection ligados no repositório.
+- ESP-13 Privacidade/LGPD/governança de IA: PASSA. Sem coleta, sem
+  conta, histórico local apagável, `PRIVACY.md`; o produto ensina
+  governança de IA sem usar modelo algum.
+- ESP-14 QA/testes: PASSA. Unidade, interface, fuzz, mutação com
+  break de 100%, regressão visual com teto de diff declarado.
+- ESP-15 Performance: PASSA. Orçamento de celular declarado e
+  medido no CI, fontes só latinas, Lighthouse com teto.
+- ESP-16 Acessibilidade: PASSA. Skip link com âncora real, teclado
+  completo, foco visível, movimento reduzido e axe no gate.
+- ESP-17 Código limpo/higiene: PASSA. Lint, typecheck e formato
+  reais que reprovam, sem travessão em material.
+- ESP-18 Documentação/DX: PASSA. README com fonte e honestidade
+  sobre o limite, matriz de testes, ameaça, design e produto.
+- ESP-19 Release/supply chain: PASSA. Actions por SHA com
+  actions.lock, SBOM na release da tag v1.0.0 e Scorecard.
+- ESP-20 Observabilidade/incidente: PASSA. Uptime de Pages,
+  security.txt e `INCIDENT-RESPONSE.md` na raiz.
+- ESP-21 Dados/ML/IA: N/A. Nenhum modelo, inferência ou dado de
+  treino neste produto; inteligência artificial é o tema do jogo,
+  não um componente dele.

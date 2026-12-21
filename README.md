@@ -13,6 +13,8 @@ para entender a lógica da classificação antes de a regra existir.
 
 Jogue: https://manoelvictord.github.io/alto-risco-ou-nao/
 
+![Ata de classificação do jogo no computador](public/screenshots/jogo-desktop.jpg)
+
 ## Como funciona
 
 Cada ficha descreve um uso de inteligência artificial. Você carimba uma

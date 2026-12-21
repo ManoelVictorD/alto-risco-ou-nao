@@ -1,6 +1,10 @@
 import "./index.css";
 import { montarApp } from "./ui/app";
 
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+
 const raiz = document.getElementById("app");
 if (raiz) {
   // Pequena espera para o estado carregando ser percebido e testado,

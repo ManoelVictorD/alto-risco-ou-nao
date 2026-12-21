@@ -2,6 +2,11 @@
 
 ## 1.0.0 · 21/12/2026
 
+- Passada ESP-01 a ESP-07: produto com JTBD, North Star e guarda,
+  dicionário de dados, mobile/PWA com ícones PNG, maskable distinto,
+  shortcut, screenshots, service worker, schema.org, Open Graph e
+  sitemap; especialistas renumerados para o ROSTER oficial.
+
 - Nascimento no lote de 21/12/2026 do programa diário de projetos.
 - Jogo de classificação com 18 casos de treino, 6 por categoria:
   proibido, alto risco e uso comum.
