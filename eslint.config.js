@@ -48,6 +48,12 @@ export default tseslint.config(
     },
   },
   {
+    files: ["public/sw.js"],
+    languageOptions: {
+      globals: { ...globals.serviceworker },
+    },
+  },
+  {
     files: ["scripts/**/*.mjs", "tests/**/*.mjs", "*.config.js", "mutacao.config.mjs"],
     languageOptions: {
       globals: { ...globals.node, ...globals.browser },
