@@ -31,6 +31,8 @@ jobs:
         run: npm ci --ignore-scripts
       - name: Lint (ESLint)
         run: npm run lint
+      - name: Lint de design (A160, tokens)
+        run: npm run design-lint
       - name: Código morto e dependência sem uso (Knip)
         run: npm run knip
       - name: Links relativos da documentação
