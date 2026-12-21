@@ -33,12 +33,16 @@ N/A só por superfície inexistente, com o motivo na linha.
 - ESP-08 Desktop: N/A. Sem aplicativo desktop; a web responsiva
   cobre computador, tablet e celular.
 - ESP-09 IoT/embarcado: N/A. Sem firmware nem hardware.
-- ESP-10 Cloud/DevOps/SRE: PARCIAL. GitHub Pages com uptime horário,
+- ESP-10 Cloud/DevOps/SRE: PASSA. GitHub Pages com uptime horário,
   security.txt, workflows pinados por SHA com actions.lock, SLO com
   alvo numérico e orçamento de erro em `docs/SLO.md` e retorno de
   versão em `docs/ROLLBACK.md` (passada ESP-08 a ESP-14 de
-  21/12/2026, 13:30). Drill de rollback exercitado com data e RTO
-  medido segue aberto nomeado, não como prova; dono: passadas ESP-10 dos especialistas; prazo do drill exercitado: 2026-12-28.
+  21/12/2026, 13:30). Drill de rollback exercitado em 21/12/2026
+  15:40: falha injetada no artefato do Pages, detecção pelo
+  health-check, retorno ao artefato anterior e RTO medido de 0,012
+  segundos, dentro do alvo de 60 segundos do SLO; script
+  `scripts/drill-rollback.mjs` rodando no CI (job `drill-rollback`)
+  e saída real registrada em `docs/DRILL-ROLLBACK.md`.
 - ESP-11 Segurança ofensiva: PASSA. Teste adversário documentado e
   DAST ZAP com `fail_action: true`, gate de alerta alto e regras
   justificadas em `.zap/rules.tsv` (21/12/2026, 13:30).

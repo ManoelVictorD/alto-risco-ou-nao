@@ -34,3 +34,11 @@ migração nenhuma.
 O histórico local de quem já jogou não é apagado pelo rollback: ele
 fica no navegador e continua válido, porque o formato do histórico
 não muda entre versões sem migração declarada no código.
+
+## Drill exercitado
+
+Este procedimento é exercitado de verdade pelo script de drill, que
+publica o artefato, injeta uma versão defeituosa, confirma a
+detecção pelo health-check, executa o retorno e mede o RTO. Roda no
+CI em todo push (job `drill-rollback`) e a execução registrada com
+data, tempos e resultado está em `docs/DRILL-ROLLBACK.md`.

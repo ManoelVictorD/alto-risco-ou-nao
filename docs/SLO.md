@@ -13,6 +13,7 @@ dentro do orçamento de peso, medido pelo que o repositório já roda.
 | Correção do conteúdo | Gate de frescor (`npm run check:frescor`) com validade declarada da fonte; vencida, o CI reprova | 100% dos deploys com fonte dentro da validade |
 | Peso no celular | `scripts/perf-budget.mjs` sobre o `dist` real em gzip: JavaScript até 200 KB, CSS até 50 KB, fontes até 100 KB, total até 600 KB | 100% dos deploys dentro do teto |
 | Qualidade do deploy | CI e workflow de Pages verdes no HEAD publicado, incluindo testes, axe e console silencioso | Nenhum deploy com CI vermelho |
+| RTO de rollback | Drill exercitado `scripts/drill-rollback.mjs` no CI (job `drill-rollback`): falha injetada, detecção pelo health-check e republicação do artefato anterior, com registro em `docs/DRILL-ROLLBACK.md` | Mecanismo de retorno em até 60 segundos da detecção à página saudável |
 
 ## Orçamento de erro
 
