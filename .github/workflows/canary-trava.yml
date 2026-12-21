@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - name: Conferir canário plantado (sem acessar a URL)
         run: |
-          padrao='https://[a-z0-9-]+\.canarytokens\.[a-z]+/'
+          padrao='https://([a-z0-9-]+\.)?canarytokens\.[a-z]+/'
           grep -Eq "$padrao" README.md || { echo "FALHA: canário ausente no README"; exit 1; }
           grep -Eq "$padrao" THREAT-MODEL.md || { echo "FALHA: canário ausente no THREAT-MODEL"; exit 1; }
           url_readme=$(grep -Eo "$padrao[^ )]+" README.md | head -1)
