@@ -1,0 +1,14 @@
+{
+  "name": "Alto Risco ou Não",
+  "short_name": "Alto Risco?",
+  "description": "Jogo de classificação: uso proibido, alto risco ou uso comum no substitutivo do Marco Legal da IA. Ainda não é lei.",
+  "lang": "pt-BR",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f7f1e3",
+  "theme_color": "#6d1220",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

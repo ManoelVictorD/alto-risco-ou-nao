@@ -1,0 +1,25 @@
+{
+  "projeto": "alto-risco-ou-nao",
+  "tipo": "jogo de classificacao",
+  "arquetipo": "ata de plenario com ficha e tres carimbos verticais",
+  "layout": "cabecalho de ata, abas, placar em faixa, grade ficha e carimbos, retorno abaixo",
+  "paleta": [
+    "#f7f1e3",
+    "#6d1220",
+    "#a31621",
+    "#92400e",
+    "#166534"
+  ],
+  "tipografia": [
+    "Libre Franklin Variable",
+    "Public Sans Variable"
+  ],
+  "movimento": "animacao curta de carimbar em CSS, movimento reduzido respeitado",
+  "objetoAssinatura": "carimbo de borda dupla inclinado por categoria",
+  "antiReferencias": [
+    "caixa de mensagens",
+    "balcao de loja",
+    "dashboard de cards",
+    "paleta Armadaine"
+  ]
+}

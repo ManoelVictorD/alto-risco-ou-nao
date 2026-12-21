@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Jogo de classificação em linguagem simples sobre o substitutivo do Marco Legal da IA: uso proibido, alto risco ou uso comum. Fonte ITS-Rio e Mobile Time, 19/12/2026. Ainda não é lei."
+    />
+    <meta name="theme-color" content="#6d1220" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Alto Risco ou Não: carimbe o uso de IA (ainda não é lei)</title>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o jogo</a>
+    <div id="app" data-estado="carregando" aria-busy="true">
+      <p class="carregando-texto" role="status">
+        Carregando a ata de classificação...
+      </p>
+    </div>
+    <noscript>
+      <p>
+        Este jogo precisa de JavaScript para carimbar os casos. Sem ele,
+        leia o resumo no README do repositório: o substitutivo do Marco
+        Legal da IA amplia os usos de alto risco de 12 para 16 e separa o
+        uso proibido (ITS-Rio e Mobile Time, 19/12/2026). Ainda não é lei.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
