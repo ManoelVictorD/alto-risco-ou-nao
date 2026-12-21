@@ -34,9 +34,14 @@ N/A só por superfície inexistente, com o motivo na linha.
   cobre computador, tablet e celular.
 - ESP-09 IoT/embarcado: N/A. Sem firmware nem hardware.
 - ESP-10 Cloud/DevOps/SRE: PASSA. GitHub Pages com uptime horário,
-  security.txt e workflows pinados por SHA com actions.lock.
+  security.txt, workflows pinados por SHA com actions.lock, SLO com
+  alvo numérico e orçamento de erro em `docs/SLO.md` e retorno de
+  versão em `docs/ROLLBACK.md` (passada ESP-08 a ESP-14 de
+  21/12/2026, 13:30). Drill de rollback exercitado com data e RTO
+  medido segue como lacuna declarada, não como prova.
 - ESP-11 Segurança ofensiva: PASSA. Teste adversário documentado e
-  DAST ZAP com gate e regras justificadas em `.zap/rules.tsv`.
+  DAST ZAP com `fail_action: true`, gate de alerta alto e regras
+  justificadas em `.zap/rules.tsv` (21/12/2026, 13:30).
 - ESP-12 Segurança defensiva/AppSec: PASSA. CSP restritiva,
   Dependabot com cooldown e auditoria bloqueante, secret scanning
   com push protection ligados no repositório.
