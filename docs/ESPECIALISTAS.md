@@ -63,9 +63,16 @@ N/A só por superfície inexistente, com o motivo na linha.
 - ESP-18 Documentação/DX: PASSA. README com fonte e honestidade
   sobre o limite, matriz de testes, ameaça, design e produto.
 - ESP-19 Release/supply chain: PASSA. Actions por SHA com
-  actions.lock, SBOM na release da tag v1.0.0 e Scorecard.
+  actions.lock, SBOM na release da tag v1.0.0, Scorecard e retorno
+  de versão em `docs/ROLLBACK.md` (republicação do commit bom ou
+  commit de reversão, sem reescrever a main), exercitado pelo drill
+  `scripts/drill-rollback.mjs` no CI com registro em
+  `docs/DRILL-ROLLBACK.md`.
 - ESP-20 Observabilidade/incidente: PASSA. Uptime de Pages,
-  security.txt e `INCIDENT-RESPONSE.md` na raiz.
+  security.txt, `INCIDENT-RESPONSE.md` na raiz e SLO numérico em
+  `docs/SLO.md`: disponibilidade de 99,5% das verificações horárias
+  do mês (orçamento de erro de no máximo 3 verificações), peso no
+  celular dentro do teto gzip e RTO de rollback de até 60 segundos.
 - ESP-21 Dados/ML/IA: N/A. Nenhum modelo, inferência ou dado de
   treino neste produto; inteligência artificial é o tema do jogo,
   não um componente dele.
