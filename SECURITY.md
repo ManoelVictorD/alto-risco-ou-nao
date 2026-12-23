@@ -1,5 +1,13 @@
 # Segurança
 
+## Versões suportadas
+
+| Versão | Suporte |
+|---|---|
+| 1.0.x (atual: 1.0.0) | Sim, correções de segurança |
+| anteriores a 1.0.0 | Não |
+
+
 Reporte vulnerabilidade pelo canal privado do GitHub:
 https://github.com/ManoelVictorD/alto-risco-ou-nao/security/advisories/new
 
