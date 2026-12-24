@@ -75,7 +75,7 @@ observada dividida por 1%: queima de 1x consome o orçamento
 exatamente no ritmo do mês; acima disso, o orçamento acaba antes do
 fim da janela.
 
-SLI medido: verificações do workflow de uptime sobre https://manoelvictord.github.io/alto-risco-ou-não/.
+SLI medido: verificações do workflow de uptime sobre https://manoelvictord.github.io/alto-risco-ou-nao/.
 
 | Severidade | Queima | Janela longa | Janela curta | Orcamento consumido | Ação |
 |---|---|---|---|---|---|
