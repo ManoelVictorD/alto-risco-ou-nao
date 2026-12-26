@@ -2,7 +2,7 @@ import "./index.css";
 import { montarApp } from "./ui/app";
 
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
+  navigator.serviceWorker.register("./sw.js").catch(() => { /* sem service worker o jogo carrega online: offline é bônus */ });
 }
 
 const raiz = document.getElementById("app");

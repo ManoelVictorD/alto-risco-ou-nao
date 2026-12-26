@@ -31,3 +31,15 @@ a página respondeu naquela hora, não mede latência de usuário real
 nem cobre queda entre duas verificações. Latência de carregamento é
 controlada pelo orçamento de peso acima e pelo Lighthouse no CI, não
 por telemetria, porque o jogo não coleta nada de quem joga.
+
+## Critério para chamar uma pessoa (2026-12-26)
+
+É um jogo estático, sem conta e sem coleta, então o chamado humano é
+estreito de propósito: página fora do ar em verificações seguidas, ou
+conteúdo no ar ensinando o contrário do que a fonte diz sobre uso de
+IA de alto risco, com correção ou rollback ao alcance. Urgência, ação
+possível e impacto visível precisam aparecer juntos; impacto aqui é
+jogador aprendendo carimbo errado sobre um tema que ainda nem é lei.
+Falha única do health-check horário, fonte externa lenta ou peso de
+página perto do teto entram na issue e esperam a fila, sem escalar
+para ninguém. Mesmo alerta, mesma causa, nenhum chamado repetido.

@@ -102,3 +102,31 @@ N/A só por superfície inexistente, com o motivo na linha.
 
 - ESP-18 Documentação e DX: PASSA nesta passada. Criado `llms.txt` na raiz com título, resumo coerente com o README e links só para arquivos existentes, conferidos um a um. Índice Diátaxis em `docs/DOCUMENTACAO.md` separando tutorial, guia de tarefa, referência e explicação sobre os documentos que existem, com modo ausente registrado quando for o caso, sem conteúdo inventado.
 - ESP-19 Release e supply chain: PASSA nesta passada no recorte conferido. `SECURITY.md` ganhou tabela de versões suportadas verdadeira para a versão real do repo (1.0.0), preservado o canal de reporte já existente. CHANGELOG conferido contra essa versão. Sem docs/RELEASE.md próprio até esta data: lacuna registrada, nenhum guia inventado.
+
+## Passada ESP-15 a ESP-21 de 2026-12-26, Alto Risco ou Não
+
+Jogo de carimbar uso de IA, com o aviso de que ainda não é lei; a
+conferência foi se a página ensina certo e se sustenta sozinha.
+
+- ESP-15, imagem responsiva: N/A. A imagem de compartilhamento é
+  metadado para rede social, não conteúdo da página, e nenhum
+  elemento de imagem aparece no fluxo do jogo. Sem imagem exibida,
+  srcset não se aplica.
+- ESP-16, título de página: PASSA. Título único nomeia o jogo e o
+  aviso de que ainda não é lei; página única, sem troca de vista.
+- ESP-17, exceção capturada: PASSA com correção. A varredura achou o
+  registro do service worker calado; agora o catch declara que o
+  jogo carrega online sem ele. O bloco de armazenamento já
+  justificava seguir utilizável sem persistir.
+- ESP-18, variáveis de ambiente: PASSA com correção. `.env.example`
+  novo documenta UPDATE_BASELINES dos testes visuais, o caminho do
+  Chromium e as variáveis do sistema e da plataforma.
+- ESP-19, revisão de dependência no PR: PASSA. Job dependency-review
+  no ci.yml, só em pull request, SHA completo no actions.lock,
+  reprovando severidade alta em dependência nova ou atualizada.
+- ESP-20, alerta acionável: PASSA com correção. O SLO ganhou o
+  critério estreito de chamado, próprio de jogo estático: fora do ar
+  em verificações seguidas ou ensinando o contrário da fonte.
+- ESP-21, esquema de treino e serviço: N/A. Não há modelo treinado
+  nem serviço de inferência; os casos do jogo são regra e fonte
+  declaradas.
