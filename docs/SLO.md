@@ -43,3 +43,16 @@ jogador aprendendo carimbo errado sobre um tema que ainda nem é lei.
 Falha única do health-check horário, fonte externa lenta ou peso de
 página perto do teto entram na issue e esperam a fila, sem escalar
 para ninguém. Mesmo alerta, mesma causa, nenhum chamado repetido.
+
+## Modo degradado do jogo, 2027-01-02
+
+Gatilho: armazenamento local bloqueado, historico corrompido ou
+aparelho sem espaco para guardar a partida. Reducao: a partida segue
+em memoria, o placar da rodada aparece completo e o historico
+acumulado sai parcial e sinalizado como nao salvo. Limite aceito:
+nenhum recorde inventado e nenhuma categoria reclassificada para
+compensar caso perdido. Sinalizacao: aviso junto ao placar declara
+que o historico nao foi gravado. Exercicio: testes de historico e de
+placar vazio cobrem o caminho; volta ao completo quando o
+armazenamento aceita gravar de novo. Chave rapida: apagar o historico
+local reinicia limpo sem perder os casos.

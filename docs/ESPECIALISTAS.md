@@ -130,3 +130,26 @@ conferência foi se a página ensina certo e se sustenta sozinha.
 - ESP-21, esquema de treino e serviço: N/A. Não há modelo treinado
   nem serviço de inferência; os casos do jogo são regra e fonte
   declaradas.
+
+## Rotacao de 2027-01-02, ESP-08 a ESP-14, praticas da A208
+
+HEAD base: bb31f19f708b637f4f3ff6b52c231859271ed5c2. O jogo de classificacao do Marco Legal da IA foi
+relido no motor de partida, no placar por categoria e no historico
+local de quem joga.
+
+- ESP-08: N/A nomeado. Jogo de navegador sem empacotamento desktop;
+  nao ha sessao Electron nem download iniciado por aplicativo.
+- ESP-09: N/A nomeado. Nenhum aparelho fisico faz parte do treino;
+  caso, carimbo e placar vivem na pagina.
+- ESP-10: PASSA. Degradacao graciosa em `docs/SLO.md`: sem
+  armazenamento local, a partida segue em memoria e o historico
+  aparece parcial e sinalizado, sem travar o jogo.
+- ESP-11: N/A nomeado. Sem conta e sem senha; historico local nao e
+  sessao autenticada e nao existe identificador para fixar.
+- ESP-12: PASSA. `docs/REUSO-SOFTWARE.md` registra fontes
+  auto-hospedadas do Fontsource e a pilha Vite e Vitest reaproveitada,
+  com avaliacao no contexto de uso.
+- ESP-13: N/A nomeado. Treino cem por cento local, sem coleta e sem
+  dado pessoal de terceiro tratado por controlador.
+- ESP-14: PASSA. Teste de cobertura de instrucoes sobre `veredito` e
+  `placar`, inventario no cabecalho e cada faixa exercitada.
